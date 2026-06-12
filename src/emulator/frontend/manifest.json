@@ -1,0 +1,13 @@
+{
+  "version": 1781279816179,
+  "renderer": "custom-element",
+  "entry": "frontend/dist/index.js",
+  "style": [
+    "frontend/dist/automas-plugin-emulator-vue.css"
+  ],
+  "elements": [
+    {
+      "tag": "emulator-manager-page"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "automas-plugin-emulator-vue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ../../../frontend/node_modules/vite/bin/vite.js build --config vite.config.mjs --configLoader native && node scripts/write-manifest.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "file:../../../frontend/node_modules/@vitejs/plugin-vue",
+    "ant-design-vue": "file:../../../frontend/node_modules/ant-design-vue",
+    "typescript": "file:../../../frontend/node_modules/typescript",
+    "vite": "file:../../../frontend/node_modules/vite",
+    "vue": "file:../../../frontend/node_modules/vue"
+  },
+  "devDependencies": {}
+}

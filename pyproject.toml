@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automas_plugin_emulator"
+version = "0.0.1"
+description = "AUTO-MAS emulator management system plugin"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.0", "auto-mas-core>=5.2.0"]
+
+[project.entry-points."auto_mas.plugins"]
+emulator = "emulator.plugin:Plugin"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+emulator = [
+  "frontend/manifest.json",
+  "frontend/dist/*.js",
+  "frontend/dist/*.css",
+]
