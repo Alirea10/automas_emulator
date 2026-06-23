@@ -4,6 +4,7 @@ import uuid
 from typing import Any, Literal, TYPE_CHECKING
 
 if TYPE_CHECKING:
+    from app.models.emulator import DeviceBase
     from auto_mas_core import PluginContext, PluginHttpRequest
 
 
@@ -46,7 +47,7 @@ class EmulatorService:
             data.append({"label": device.title, "value": index})
         return data
 
-    async def get_instance(self, emulator_id: str):
+    async def get_instance(self, emulator_id: str) -> DeviceBase:
         from app.core.emulator_manager import EmulatorManager
 
         return await EmulatorManager.get_emulator_instance(emulator_id)
